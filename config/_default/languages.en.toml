@@ -16,7 +16,7 @@ dateFormat = "2 January 2006"
 
 [params.author]
   name = "Sina Ghadermarzi"
-  image = "img/sina.jpg"
+  image = "img/sina-page-logo-light.webp"
   headline = "AI/ML Engineer and Researcher"
   bio = ""
   links = [

@@ -13,8 +13,8 @@ enableSearch = false
 enableCodeCopy = false
 
 # Default social-share image (og:image / twitter:image) for pages that don't
-# set their own; served from static/img/sina.jpg.
-images = ["img/sina.jpg"]
+# set their own; served from static/img/sina-page-logo-light.webp.
+images = ["img/sina-page-logo-light.webp"]
 
 # robots = ""
 
